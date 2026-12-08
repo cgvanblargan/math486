@@ -3070,6 +3070,69 @@ var ptx_lunr_docs = [
   "body": " Rock-Paper-Scissors Has No Evolutionarily Stable State   In Rock-Paper-Scissors (Problem 5.12.4 in the book), paper beats rock, scissors beats paper, and rock beats scissors. The winner gets , the loser gets , and a tie gives both players . Payoffs are listed as (Player 1, Player 2).   Rock-Paper-Scissors         Player 2:  Player 2:  Player 2:    Player 1:       Player 1:       Player 1:        Let , the strategy that plays rock, paper, and scissors equally often.     Show that is a Nash equilibrium.    Compute the payoff of each pure strategy , , and against .      Use Theorem 8.1 to show that is not an evolutionarily stable state.    It is enough to find one  for which a condition of Theorem 8.1 fails.      You may use the fact (Problem 5.12.4 in the book) that is the only Nash equilibrium of Rock-Paper-Scissors. Using a relevant theorem from this chapter, explain why the corresponding evolutionary game has no evolutionarily stable state at all.      Remark: By Theorem 7.1, every symmetric game has a symmetric Nash equilibrium. This exercise shows that nothing similar is true for evolutionarily stable states: being evolutionarily stable is a stronger requirement than being a Nash equilibrium, and some games have no evolutionarily stable state.   "
 },
 {
+  "id": "ch8-answers",
+  "level": "1",
+  "url": "ch8-answers.html",
+  "type": "Exercises",
+  "number": "8.4",
+  "title": "Answers to Ch. 8 Exercises",
+  "body": " Answers to Ch. 8 Exercises   Answers to the exercises of this chapter. Click an exercise to open it, click a part to open that part, then click Solution to reveal the answer.  These are the answers to the questions, not fully worked solutions. Enough is shown that you can tell whether your own work got to the correct conclusion.     A Completely Mixed Evolutionarily Stable State   The only symmetric Nash equilibrium   Which theorem shows is the only symmetric Nash equilibrium?    Theorem 8.3. Its hypotheses hold: is evolutionarily stable, and all three pure strategies are active, since , , and are all positive. So is not a Nash equilibrium for any , and there are no other evolutionarily stable states.     No pure symmetric Nash equilibria   Why are none of , , Nash equilibria?    By Theorem 8.3 (part (a)), is not a Nash equilibrium for any . Take , , or .     A strict Nash equilibrium   What can you conclude about , and about states with all three strategies active?    Theorem 8.2: is evolutionarily stable. Theorem 8.3: no state with all three strategies active is evolutionarily stable, since if one were, could not be a Nash equilibrium.     Two completely mixed symmetric equilibria   Why is neither nor evolutionarily stable?    If were evolutionarily stable, then by Theorem 8.3 (all pure strategies are active in ), would not be a Nash equilibrium, a contradiction. The same argument with the roles switched works for .       Evolutionary Stability with Two Pure Strategies   Pure strategy Nash equilibria   Find all pure strategy Nash equilibria.         Player 2: Player 2:    Player 1:    Player 1:    The pure strategy Nash equilibria are and . (Against , is better since ; against , is better since .)     Are or evolutionarily stable?   Which strategies from these equilibria are evolutionarily stable?    Neither. Both equilibria are asymmetric, so and are not Nash equilibria. Condition (1) of Theorem 8.1 fails for both and .     The mixed equilibrium   Use Theorem 8.5 to find , and decide whether is evolutionarily stable.    Here , , , , so and , with and : case (4). Then and by case (4) of Theorem 8.5, is evolutionarily stable.       Checking the Conditions of Theorem 8.1   Why Theorem 8.5 doesn't apply   Why doesn't Theorem 8.5 apply?    Theorem 8.5 requires , but here .     Are and evolutionarily stable?   Determine whether and are evolutionarily stable.     : yes. is a strict Nash equilibrium ( ), so is evolutionarily stable by Theorem 8.2.   : no. Take . Then , so condition (2) of Theorem 8.1 applies, but is not greater than .     No mixed evolutionarily stable state   Why is , , not evolutionarily stable?    Theorem 8.3: both pure strategies are active in , so if were evolutionarily stable, and could not be Nash equilibria. But they are.  Optional check: and , so is not even a Nash equilibrium.       Hawk, Dove, and Owl   The payoffs for   Show how the payoffs for were calculated.    With probability , Player 1 arrived first, so the owl plays : dove vs. dove gives . With probability , Player 2 arrived first, so the owl plays : dove vs. hawk gives . Averaging:      Pure strategy Nash equilibria   Use best responses to find all pure strategy Nash equilibria.          Player 2: Player 2: Player 2:    Player 1:    Player 1:    Player 1:    The pure strategy Nash equilibria are , , and . (Since , both and are negative, and .)     Which are evolutionarily stable?   For each Nash equilibrium, is the equilibrium strategy evolutionarily stable?     and are not symmetric, so they give no evolutionarily stable state. (Neither nor is a Nash equilibrium.)   is a strict Nash equilibrium, since against , earns and earns , both less than . So is evolutionarily stable by Theorem 8.2.       Rock-Paper-Scissors Has No Evolutionarily Stable State   is a Nash equilibrium   Show that is a Nash equilibrium.     . All three pure strategies are active and earn the same payoff, so by Theorem 5.2, is a Nash equilibrium.     is not evolutionarily stable   Use Theorem 8.1 to show is not evolutionarily stable.    Take . Then , so condition (2) applies, but is not greater than . Condition (2) fails.     No evolutionarily stable state   Why does the evolutionary game have no evolutionarily stable state?    By condition (1) of Theorem 8.1, an evolutionarily stable state must have a Nash equilibrium. The only Nash equilibrium is , and is not evolutionarily stable by part (b).     "
+},
+{
+  "id": "ch8-answers-2-1",
+  "level": "2",
+  "url": "ch8-answers.html#ch8-answers-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Solution "
+},
+{
+  "id": "ans-hw-ess-unique-symmetric",
+  "level": "2",
+  "url": "ch8-answers.html#ans-hw-ess-unique-symmetric",
+  "type": "Exercise",
+  "number": "8.4.1",
+  "title": "A Completely Mixed Evolutionarily Stable State.",
+  "body": " A Completely Mixed Evolutionarily Stable State   The only symmetric Nash equilibrium   Which theorem shows is the only symmetric Nash equilibrium?    Theorem 8.3. Its hypotheses hold: is evolutionarily stable, and all three pure strategies are active, since , , and are all positive. So is not a Nash equilibrium for any , and there are no other evolutionarily stable states.     No pure symmetric Nash equilibria   Why are none of , , Nash equilibria?    By Theorem 8.3 (part (a)), is not a Nash equilibrium for any . Take , , or .     A strict Nash equilibrium   What can you conclude about , and about states with all three strategies active?    Theorem 8.2: is evolutionarily stable. Theorem 8.3: no state with all three strategies active is evolutionarily stable, since if one were, could not be a Nash equilibrium.     Two completely mixed symmetric equilibria   Why is neither nor evolutionarily stable?    If were evolutionarily stable, then by Theorem 8.3 (all pure strategies are active in ), would not be a Nash equilibrium, a contradiction. The same argument with the roles switched works for .    "
+},
+{
+  "id": "ans-hw-ess-two-strategies",
+  "level": "2",
+  "url": "ch8-answers.html#ans-hw-ess-two-strategies",
+  "type": "Exercise",
+  "number": "8.4.2",
+  "title": "Evolutionary Stability with Two Pure Strategies.",
+  "body": " Evolutionary Stability with Two Pure Strategies   Pure strategy Nash equilibria   Find all pure strategy Nash equilibria.         Player 2: Player 2:    Player 1:    Player 1:    The pure strategy Nash equilibria are and . (Against , is better since ; against , is better since .)     Are or evolutionarily stable?   Which strategies from these equilibria are evolutionarily stable?    Neither. Both equilibria are asymmetric, so and are not Nash equilibria. Condition (1) of Theorem 8.1 fails for both and .     The mixed equilibrium   Use Theorem 8.5 to find , and decide whether is evolutionarily stable.    Here , , , , so and , with and : case (4). Then and by case (4) of Theorem 8.5, is evolutionarily stable.    "
+},
+{
+  "id": "ans-hw-ess-theorem-8-1",
+  "level": "2",
+  "url": "ch8-answers.html#ans-hw-ess-theorem-8-1",
+  "type": "Exercise",
+  "number": "8.4.3",
+  "title": "Checking the Conditions of Theorem 8.1.",
+  "body": " Checking the Conditions of Theorem 8.1   Why Theorem 8.5 doesn't apply   Why doesn't Theorem 8.5 apply?    Theorem 8.5 requires , but here .     Are and evolutionarily stable?   Determine whether and are evolutionarily stable.     : yes. is a strict Nash equilibrium ( ), so is evolutionarily stable by Theorem 8.2.   : no. Take . Then , so condition (2) of Theorem 8.1 applies, but is not greater than .     No mixed evolutionarily stable state   Why is , , not evolutionarily stable?    Theorem 8.3: both pure strategies are active in , so if were evolutionarily stable, and could not be Nash equilibria. But they are.  Optional check: and , so is not even a Nash equilibrium.    "
+},
+{
+  "id": "ans-hw-hawk-dove-owl",
+  "level": "2",
+  "url": "ch8-answers.html#ans-hw-hawk-dove-owl",
+  "type": "Exercise",
+  "number": "8.4.4",
+  "title": "Hawk, Dove, and Owl.",
+  "body": " Hawk, Dove, and Owl   The payoffs for   Show how the payoffs for were calculated.    With probability , Player 1 arrived first, so the owl plays : dove vs. dove gives . With probability , Player 2 arrived first, so the owl plays : dove vs. hawk gives . Averaging:      Pure strategy Nash equilibria   Use best responses to find all pure strategy Nash equilibria.          Player 2: Player 2: Player 2:    Player 1:    Player 1:    Player 1:    The pure strategy Nash equilibria are , , and . (Since , both and are negative, and .)     Which are evolutionarily stable?   For each Nash equilibrium, is the equilibrium strategy evolutionarily stable?     and are not symmetric, so they give no evolutionarily stable state. (Neither nor is a Nash equilibrium.)   is a strict Nash equilibrium, since against , earns and earns , both less than . So is evolutionarily stable by Theorem 8.2.    "
+},
+{
+  "id": "ans-hw-rps-no-ess",
+  "level": "2",
+  "url": "ch8-answers.html#ans-hw-rps-no-ess",
+  "type": "Exercise",
+  "number": "8.4.5",
+  "title": "Rock-Paper-Scissors Has No Evolutionarily Stable State.",
+  "body": " Rock-Paper-Scissors Has No Evolutionarily Stable State   is a Nash equilibrium   Show that is a Nash equilibrium.     . All three pure strategies are active and earn the same payoff, so by Theorem 5.2, is a Nash equilibrium.     is not evolutionarily stable   Use Theorem 8.1 to show is not evolutionarily stable.    Take . Then , so condition (2) applies, but is not greater than . Condition (2) fails.     No evolutionarily stable state   Why does the evolutionary game have no evolutionarily stable state?    By condition (1) of Theorem 8.1, an evolutionarily stable state must have a Nash equilibrium. The only Nash equilibrium is , and is not evolutionarily stable by part (b).    "
+},
+{
   "id": "ch9-page1-autonomous-equations",
   "level": "1",
   "url": "ch9-page1-autonomous-equations.html",
