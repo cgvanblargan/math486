@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Chapter 8 answers.
+
+     Same structure as ch6-answers.ptx: an <exercises> division, so every
+     level is a dropdown. Exercise numbering restarts inside each
+     <exercises> division, so the numbers here line up with
+     ch8-exercises.ptx automatically. Keep the order of <exercise>
+     elements (and of their tasks) identical to that file.
+  -->
+
+<exercises xml:id="ch8-answers" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Answers to Ch. 8 Exercises</title>
+
+  <introduction>
+    <p>
+      Answers to the exercises of this chapter. Click an
+      exercise to open it, click a part to open that part, then click
+      <term>Solution</term> to reveal the answer.
+    </p>
+    <p>
+      These are the answers to the questions, not fully worked solutions. Enough is shown that you can
+      tell whether your own work got to the correct conclusion.
+    </p>
+  </introduction>
+
+  <!-- ============================================================ -->
+  <exercise xml:id="ans-hw-ess-unique-symmetric">
+    <title>A Completely Mixed Evolutionarily Stable State</title>
+
+    <task xml:id="ans-ess-unique-symmetric-only-ne">
+      <title>The only symmetric Nash equilibrium</title>
+      <statement>
+        <p>
+          Which theorem shows <m>(\sigma, \sigma)</m> is the only symmetric
+          Nash equilibrium?
+        </p>
+      </statement>
+      <solution>
+        <p>
+          Theorem 8.3. Its hypotheses hold: <m>\sigma</m> is evolutionarily
+          stable, and all three pure strategies are active, since
+          <m>\frac{11}{18}</m>, <m>\frac{5}{18}</m>, and <m>\frac{2}{18}</m>
+          are all positive. So <m>(\tau, \tau)</m> is not a Nash equilibrium
+          for any <m>\tau \neq \sigma</m>, and there are no other
+          evolutionarily stable states.
+        </p>
+      </solution>
+    </task>
+
+    <task xml:id="ans-ess-unique-symmetric-pure">
+      <title>No pure symmetric Nash equilibria</title>
+      <statement>
+        <p>
+          Why are none of <m>(a, a)</m>, <m>(b, b)</m>, <m>(c, c)</m> Nash
+          equilibria?
+        </p>
+      </statement>
+      <solution>
+        <p>
+          By Theorem 8.3 (part (a)), <m>(\tau, \tau)</m> is not a Nash
+          equilibrium for any <m>\tau \neq \sigma</m>. Take
+          <m>\tau = a</m>, <m>b</m>, or <m>c</m>.
+        </p>
+      </solution>
+    </task>
+
+    <task xml:id="ans-ess-unique-symmetric-strict">
+      <title>A strict Nash equilibrium <m>(a, a)</m></title>
+      <statement>
+        <p>
+          What can you conclude about <m>a</m>, and about states with all
+          three strategies active?
+        </p>
+      </statement>
+      <solution>
+        <p>
+          Theorem 8.2: <m>a</m> is evolutionarily stable. Theorem 8.3: no
+          state with all three strategies active is evolutionarily stable,
+          since if one were, <m>(a, a)</m> could not be a Nash equilibrium.
+        </p>
+      </solution>
+    </task>
+
+    <task xml:id="ans-ess-unique-symmetric-two-mixed">
+      <title>Two completely mixed symmetric equilibria</title>
+      <statement>
+        <p>
+          Why is neither <m>\sigma</m> nor <m>\tau</m> evolutionarily stable?
+        </p>
+      </statement>
+      <solution>
+        <p>
+          If <m>\sigma</m> were evolutionarily stable, then by Theorem 8.3
+          (all pure strategies are active in <m>\sigma</m>),
+          <m>(\tau, \tau)</m> would not be a Nash equilibrium, a
+          contradiction. The same argument with the roles switched works for
+          <m>\tau</m>.
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <!-- ============================================================ -->
+  <exercise xml:id="ans-hw-ess-two-strategies">
+    <title>Evolutionary Stability with Two Pure Strategies</title>
+
+    <task xml:id="ans-ess-two-strategies-pure">
+      <title>Pure strategy Nash equilibria</title>
+      <statement>
+        <p>
+          Find all pure strategy Nash equilibria.
+        </p>
+      </statement>
+      <solution>
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+          <col halign="left" right="minor"/>
+          <col right="minor"/>
+          <col/>
+          <row header="yes" bottom="minor">
+            <cell></cell><cell>Player 2: <m>a</m></cell><cell>Player 2: <m>b</m></cell>
+          </row>
+          <row bottom="minor">
+            <cell>Player 1: <m>a</m></cell><cell><m>(w - x, w - x)</m></cell><cell><m>(\boxed{w - y}, \boxed{w})</m></cell>
+          </row>
+          <row>
+            <cell>Player 1: <m>b</m></cell><cell><m>(\boxed{w}, \boxed{w - y})</m></cell><cell><m>(0, 0)</m></cell>
+          </row>
+        </tabular>
+        <p>
+          The pure strategy Nash equilibria are <m>(a, b)</m> and
+          <m>(b, a)</m>. (Against <m>a</m>, <m>b</m> is better since
+          <m>w \gt w - x</m>; against <m>b</m>, <m>a</m> is better since
+          <m>w - y \gt 0</m>.)
+        </p>
+      </solution>
+    </task>
+
+    <task xml:id="ans-ess-two-strategies-pure-ess">
+      <title>Are <m>a</m> or <m>b</m> evolutionarily stable?</title>
+      <statement>
+        <p>
+          Which strategies from these equilibria are evolutionarily stable?
+        </p>
+      </statement>
+      <solution>
+        <p>
+          Neither. Both equilibria are asymmetric, so <m>(a, a)</m> and
+          <m>(b, b)</m> are not Nash equilibria. Condition (1) of Theorem 8.1
+          fails for both <m>a</m> and <m>b</m>.
+        </p>
+      </solution>
+    </task>
+
+    <task xml:id="ans-ess-two-strategies-mixed">
+      <title>The mixed equilibrium</title>
+      <statement>
+        <p>
+          Use Theorem 8.5 to find <m>(\sigma, \sigma)</m>, and decide whether
+          <m>\sigma</m> is evolutionarily stable.
+        </p>
+      </statement>
+      <solution>
+        <p>
+          Here <m>a = w - x</m>, <m>b = w - y</m>, <m>c = w</m>,
+          <m>d = 0</m>, so <m>a \neq c</m> and <m>b \neq d</m>, with
+          <m>a \lt c</m> and <m>d \lt b</m>: case (4). Then
+          <me>
+            \sigma = \frac{w - y}{w + x - y}\, a + \frac{x}{w + x - y}\, b,
+          </me>
+          and by case (4) of Theorem 8.5, <m>\sigma</m> is evolutionarily
+          stable.
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <!-- ============================================================ -->
+  <exercise xml:id="ans-hw-ess-theorem-8-1">
+    <title>Checking the Conditions of Theorem 8.1</title>
+
+    <task xml:id="ans-ess-theorem-8-1-no-8-5">
+      <title>Why Theorem 8.5 doesn't apply</title>
+      <statement>
+        <p>
+          Why doesn't Theorem 8.5 apply?
+        </p>
+      </statement>
+      <solution>
+        <p>
+          Theorem 8.5 requires <m>a \neq c</m>, but here <m>a = c = 4</m>.
+        </p>
+      </solution>
+    </task>
+
+    <task xml:id="ans-ess-theorem-8-1-check">
+      <title>Are <m>a</m> and <m>b</m> evolutionarily stable?</title>
+      <statement>
+        <p>
+          Determine whether <m>a</m> and <m>b</m> are evolutionarily stable.
+        </p>
+      </statement>
+      <solution>
+        <p>
+          <m>b</m>: yes. <m>(b, b)</m> is a strict Nash equilibrium
+          (<m>1 \gt 0</m>), so <m>b</m> is evolutionarily stable by Theorem
+          8.2.
+        </p>
+        <p>
+          <m>a</m>: no. Take <m>\tau = b</m>. Then
+          <m>\pi_1(b, a) = 4 = \pi_1(a, a)</m>, so condition (2) of Theorem
+          8.1 applies, but <m>\pi_1(a, b) = 0</m> is not greater than
+          <m>\pi_1(b, b) = 1</m>.
+        </p>
+      </solution>
+    </task>
+
+    <task xml:id="ans-ess-theorem-8-1-mixed">
+      <title>No mixed evolutionarily stable state</title>
+      <statement>
+        <p>
+          Why is <m>\sigma = qa + (1 - q)b</m>, <m>0 \lt q \lt 1</m>, not
+          evolutionarily stable?
+        </p>
+      </statement>
+      <solution>
+        <p>
+          Theorem 8.3: both pure strategies are active in <m>\sigma</m>, so
+          if <m>\sigma</m> were evolutionarily stable, <m>(a, a)</m> and
+          <m>(b, b)</m> could not be Nash equilibria. But they are.
+        </p>
+        <p>
+          Optional check: <m>\pi_1(a, \sigma) = 4q</m> and
+          <m>\pi_1(b, \sigma) = 4q + (1 - q) \gt 4q</m>, so
+          <m>(\sigma, \sigma)</m> is not even a Nash equilibrium.
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <!-- ============================================================ -->
+  <exercise xml:id="ans-hw-hawk-dove-owl">
+    <title>Hawk, Dove, and Owl</title>
+
+    <task xml:id="ans-hawk-dove-owl-payoffs">
+      <title>The payoffs for <m>(d, o)</m></title>
+      <statement>
+        <p>
+          Show how the payoffs for <m>(d, o)</m> were calculated.
+        </p>
+      </statement>
+      <solution>
+        <p>
+          With probability <m>\frac{1}{2}</m>, Player 1 arrived first, so the
+          owl plays <m>d</m>: dove vs. dove gives
+          <m>\left(\frac{v}{2}, \frac{v}{2}\right)</m>. With probability
+          <m>\frac{1}{2}</m>, Player 2 arrived first, so the owl plays
+          <m>h</m>: dove vs. hawk gives <m>(0, v)</m>. Averaging:
+          <me>
+            \left(\tfrac{1}{2}\cdot\tfrac{v}{2} + \tfrac{1}{2}\cdot 0,\ \tfrac{1}{2}\cdot\tfrac{v}{2} + \tfrac{1}{2}\cdot v\right) = \left(\tfrac{v}{4}, \tfrac{3v}{4}\right).
+          </me>
+        </p>
+      </solution>
+    </task>
+
+    <task xml:id="ans-hawk-dove-owl-pure">
+      <title>Pure strategy Nash equilibria</title>
+      <statement>
+        <p>
+          Use best responses to find all pure strategy Nash equilibria.
+        </p>
+      </statement>
+      <solution>
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+          <col halign="left" right="minor"/>
+          <col right="minor"/>
+          <col right="minor"/>
+          <col/>
+          <row header="yes" bottom="minor">
+            <cell></cell><cell>Player 2: <m>h</m></cell><cell>Player 2: <m>d</m></cell><cell>Player 2: <m>o</m></cell>
+          </row>
+          <row bottom="minor">
+            <cell>Player 1: <m>h</m></cell><cell><m>\left(\frac{v - w}{2}, \frac{v - w}{2}\right)</m></cell><cell><m>(\boxed{v}, \boxed{0})</m></cell><cell><m>\left(\frac{3v - w}{4}, \frac{v - w}{4}\right)</m></cell>
+          </row>
+          <row bottom="minor">
+            <cell>Player 1: <m>d</m></cell><cell><m>(\boxed{0}, \boxed{v})</m></cell><cell><m>\left(\frac{v}{2}, \frac{v}{2}\right)</m></cell><cell><m>\left(\frac{v}{4}, \frac{3v}{4}\right)</m></cell>
+          </row>
+          <row>
+            <cell>Player 1: <m>o</m></cell><cell><m>\left(\frac{v - w}{4}, \frac{3v - w}{4}\right)</m></cell><cell><m>\left(\frac{3v}{4}, \frac{v}{4}\right)</m></cell><cell><m>\left(\boxed{\frac{v}{2}}, \boxed{\frac{v}{2}}\right)</m></cell>
+          </row>
+        </tabular>
+        <p>
+          The pure strategy Nash equilibria are <m>(h, d)</m>, <m>(d, h)</m>,
+          and <m>(o, o)</m>. (Since <m>v \lt w</m>, both <m>\frac{v - w}{2}</m>
+          and <m>\frac{v - w}{4}</m> are negative, and
+          <m>\frac{3v - w}{4} \lt \frac{v}{2}</m>.)
+        </p>
+      </solution>
+    </task>
+
+    <task xml:id="ans-hawk-dove-owl-ess">
+      <title>Which are evolutionarily stable?</title>
+      <statement>
+        <p>
+          For each Nash equilibrium, is the equilibrium strategy evolutionarily
+          stable?
+        </p>
+      </statement>
+      <solution>
+        <p>
+          <m>(h, d)</m> and <m>(d, h)</m> are not symmetric, so they give no
+          evolutionarily stable state. (Neither <m>(h, h)</m> nor
+          <m>(d, d)</m> is a Nash equilibrium.)
+        </p>
+        <p>
+          <m>(o, o)</m> is a strict Nash equilibrium, since against
+          <m>o</m>, <m>h</m> earns <m>\frac{3v - w}{4}</m> and <m>d</m> earns
+          <m>\frac{v}{4}</m>, both less than <m>\frac{v}{2}</m>. So <m>o</m>
+          is evolutionarily stable by Theorem 8.2.
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <!-- ============================================================ -->
+  <exercise xml:id="ans-hw-rps-no-ess">
+    <title>Rock-Paper-Scissors Has No Evolutionarily Stable State</title>
+
+    <task xml:id="ans-rps-no-ess-nash">
+      <title><m>(\sigma, \sigma)</m> is a Nash equilibrium</title>
+      <statement>
+        <p>
+          Show that <m>(\sigma, \sigma)</m> is a Nash equilibrium.
+        </p>
+      </statement>
+      <solution>
+        <p>
+          <m>\pi_1(r, \sigma) = \pi_1(p, \sigma) = \pi_1(s, \sigma) = 0</m>.
+          All three pure strategies are active and earn the same payoff, so
+          by Theorem 5.2, <m>(\sigma, \sigma)</m> is a Nash equilibrium.
+        </p>
+      </solution>
+    </task>
+
+    <task xml:id="ans-rps-no-ess-not-stable">
+      <title><m>\sigma</m> is not evolutionarily stable</title>
+      <statement>
+        <p>
+          Use Theorem 8.1 to show <m>\sigma</m> is not evolutionarily stable.
+        </p>
+      </statement>
+      <solution>
+        <p>
+          Take <m>\tau = r</m>. Then <m>\pi_1(r, \sigma) = 0 = \pi_1(\sigma, \sigma)</m>,
+          so condition (2) applies, but <m>\pi_1(\sigma, r) = 0</m> is not
+          greater than <m>\pi_1(r, r) = 0</m>. Condition (2) fails.
+        </p>
+      </solution>
+    </task>
+
+    <task xml:id="ans-rps-no-ess-none">
+      <title>No evolutionarily stable state</title>
+      <statement>
+        <p>
+          Why does the evolutionary game have no evolutionarily stable state?
+        </p>
+      </statement>
+      <solution>
+        <p>
+          By condition (1) of Theorem 8.1, an evolutionarily stable state
+          <m>\sigma'</m> must have <m>(\sigma', \sigma')</m> a Nash
+          equilibrium. The only Nash equilibrium is <m>(\sigma, \sigma)</m>,
+          and <m>\sigma</m> is not evolutionarily stable by part (b).
+        </p>
+      </solution>
+    </task>
+  </exercise>
+</exercises>

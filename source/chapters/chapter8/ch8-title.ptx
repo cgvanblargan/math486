@@ -8,5 +8,6 @@
 <xi:include href="./page1-evolutionary-stability.ptx" />
 <xi:include href="./page2-two-pure-strategies.ptx" />
 <xi:include href="./ch8-exercises.ptx" />
+<xi:include href="./ch8-answers.ptx" />
 
 </chapter>
