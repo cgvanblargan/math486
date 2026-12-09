@@ -58,7 +58,7 @@
       </statement>
       <solution>
         <p>
-          By Theorem 8.3 (part (a)), <m>(\tau, \tau)</m> is not a Nash
+          As in part (a), Theorem 8.3 says <m>(\tau, \tau)</m> is not a Nash
           equilibrium for any <m>\tau \neq \sigma</m>. Take
           <m>\tau = a</m>, <m>b</m>, or <m>c</m>.
         </p>

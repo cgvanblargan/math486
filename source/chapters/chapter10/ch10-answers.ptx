@@ -163,7 +163,9 @@
       </statement>
       <solution>
         <p>
-          <m>\dot{p} = -p(1 - p)^2</m>
+          <m>\dot{p}_1 = \bigl(4p_1 - (4p_1^2 + 4p_1p_2 + p_2^2)\bigr)p_1</m> and
+          <m>\dot{p}_2 = \bigl(4p_1 + p_2 - (4p_1^2 + 4p_1p_2 + p_2^2)\bigr)p_2</m>,
+          which reduces to <m>\dot{p} = -p(1 - p)^2</m>.
         </p>
       </solution>
     </task>
@@ -323,7 +325,9 @@
         <p>
           Since <m>10 \gt 6</m>, no solution containing some <m>S</m>-players
           approaches all-<m>F</m>. With no <m>S</m>-players, the population
-          stays at all-<m>F</m> (Theorem 10.1(4)).
+          stays at all-<m>F</m> forever: inactive strategies stay inactive
+          (Theorem 10.1(3)). (Part (4) also works: all-<m>F</m> is a pure
+          state, so it is an equilibrium.)
         </p>
       </solution>
     </task>
